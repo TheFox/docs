@@ -43,3 +43,9 @@ browser.uidensity = 1
 ```
 sidebar.revamp = true
 ```
+
+## Disable Tab Previews
+
+```
+browser.tabs.hoverPreview.enabled = false
+```
